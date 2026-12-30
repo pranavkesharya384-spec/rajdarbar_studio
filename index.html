@@ -1,0 +1,941 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Raj Darbar Family Restaurant | Tajpur, Samastipur</title>
+<meta name="description" content="Visit Raj Darbar Family Restaurant, Tajpur. Enjoy delicious biryani, tandoori, Indian cuisine, family dining and banquet hall facilities.">
+<meta name="theme-color" content="#15120e">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Restaurant",
+  "name": "Raj Darbar Family Restaurant",
+  "telephone": "+91-70703-07026",
+  "servesCuisine": ["Indian", "Biryani", "Tandoori"],
+  "openingHours": "Mo-Su 10:00-22:00",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Near Honda Showroom, Gandhi Chowk, NH-122",
+    "addressLocality": "Tajpur",
+    "addressRegion": "Bihar",
+    "postalCode": "848130",
+    "addressCountry": "IN"
+  }
+}
+</script>
+
+<style>
+:root {
+  --gold: #d5a84c;
+  --gold-light: #f2d58d;
+  --dark: #15120e;
+  --dark2: #211b14;
+  --cream: #f8f1e5;
+  --muted: #b9ad9c;
+  --veg: #38b778;
+  --nonveg: #e05a47;
+}
+* { margin:0; padding:0; box-sizing:border-box; }
+html { scroll-behavior:smooth; overflow-x:hidden; }
+body {
+  background:var(--dark);
+  color:var(--cream);
+  font-family:'Poppins',sans-serif;
+  overflow-x:hidden;
+}
+a { color:inherit; text-decoration:none; }
+button { font-family:inherit; cursor:pointer; }
+:focus-visible { outline:2px solid var(--gold-light); outline-offset:2px; }
+.container { width:min(1150px,90%); margin:auto; }
+
+.topbar {
+  background:#0d0b08;
+  color:var(--gold-light);
+  padding:9px 5%;
+  text-align:center;
+  font-size:12px;
+  letter-spacing:1px;
+}
+header {
+  position:sticky;
+  top:0;
+  z-index:100;
+  background:rgba(21,18,14,.96);
+  border-bottom:1px solid rgba(213,168,76,.2);
+  backdrop-filter:blur(12px);
+}
+.nav {
+  width:min(1200px,92%);
+  margin:auto;
+  min-height:78px;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:20px;
+}
+.logo {
+  font-family:'Cormorant Garamond',serif;
+  font-size:29px;
+  font-weight:700;
+  color:var(--gold-light);
+  line-height:1;
+}
+.logo small {
+  display:block;
+  font-family:'Poppins',sans-serif;
+  font-size:9px;
+  letter-spacing:4px;
+  text-align:center;
+  margin-top:6px;
+  color:var(--cream);
+}
+.nav-links { display:flex; gap:27px; align-items:center; }
+.nav-links a { font-size:12px; color:#eee2d0; transition:.3s; }
+.nav-links a:hover { color:var(--gold); }
+.nav-btn,.btn {
+  display:inline-flex;
+  justify-content:center;
+  align-items:center;
+  gap:8px;
+  padding:13px 22px;
+  background:var(--gold);
+  color:#17120b;
+  border:1px solid var(--gold);
+  font-weight:600;
+  font-size:12px;
+  letter-spacing:.5px;
+  transition:.3s;
+}
+.nav-btn:hover,.btn:hover { background:transparent; color:var(--gold-light); }
+.btn-outline { background:transparent; color:var(--gold-light); }
+.btn-outline:hover { background:var(--gold); color:#17120b; }
+.menu-toggle {
+  display:none;
+  color:var(--gold);
+  font-size:27px;
+  background:none;
+  border:0;
+}
+
+.hero {
+  min-height:640px;
+  display:flex;
+  align-items:center;
+  position:relative;
+  background:
+    linear-gradient(90deg,rgba(12,10,7,.96) 0%,rgba(12,10,7,.82) 48%,rgba(12,10,7,.25) 100%),
+    url('https://lh3.googleusercontent.com/grass-cs/AL4_8Wj75b3BD6x1wsLLisjI0zyKfpuIV0ZUsGvk0YJGyffyrUAHFmKzRdLghxUpC1npdJlezM44oxfkIQ9OnNIwRRg8ADBFCdxPmSejo-a-OW6JMTcLmtzAdUkJZaGL5sybJwZZ74v9cGVRlpo=k-no') center/cover;
+}
+.hero-content { max-width:680px; padding:100px 0; }
+.eyebrow {
+  color:var(--gold-light);
+  text-transform:uppercase;
+  letter-spacing:4px;
+  font-size:11px;
+  font-weight:600;
+}
+.hero h1 {
+  font-family:'Cormorant Garamond',serif;
+  font-size:clamp(52px,8vw,91px);
+  line-height:.98;
+  margin:22px 0;
+  font-weight:600;
+}
+.hero h1 span { color:var(--gold); }
+.hero p {
+  color:#ded4c6;
+  font-size:14px;
+  line-height:2;
+  max-width:520px;
+  margin-bottom:30px;
+}
+.hero-buttons { display:flex; flex-wrap:wrap; gap:13px; }
+.hero-note {
+  margin-top:32px;
+  color:var(--gold-light);
+  font-size:11px;
+  letter-spacing:1px;
+}
+
+.section { padding:95px 0; }
+.section-heading { text-align:center; margin-bottom:48px; }
+.section-heading h2 {
+  font-family:'Cormorant Garamond',serif;
+  font-size:clamp(38px,5vw,57px);
+  color:var(--cream);
+}
+.section-heading p {
+  color:var(--muted);
+  font-size:13px;
+  margin-top:12px;
+  line-height:1.8;
+}
+.gold-line {
+  width:55px;
+  height:2px;
+  background:var(--gold);
+  margin:18px auto;
+}
+
+.intro-grid {
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:55px;
+  align-items:center;
+}
+.intro-image {
+  min-height:440px;
+  background:
+    linear-gradient(0deg,rgba(0,0,0,.22),transparent),
+    url('https://images.unsplash.com/photo-1559339352-11d035aa65de?auto=format&fit=crop&w=1000&q=85') center/cover;
+  border:1px solid rgba(213,168,76,.35);
+  position:relative;
+}
+.intro-image::after {
+  content:'EST. 2014';
+  position:absolute;
+  bottom:20px;
+  right:20px;
+  z-index:2;
+  background:var(--gold);
+  color:#17120b;
+  padding:13px 20px;
+  font-size:12px;
+  font-weight:700;
+  letter-spacing:2px;
+}
+.intro-text h2 {
+  font-family:'Cormorant Garamond',serif;
+  font-size:49px;
+  line-height:1.08;
+  margin:15px 0 20px;
+}
+.intro-text h2 span { color:var(--gold); }
+.intro-text p {
+  color:var(--muted);
+  font-size:13px;
+  line-height:2;
+  margin-bottom:15px;
+}
+.stats {
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:12px;
+  margin-top:28px;
+}
+.stat { border-left:2px solid var(--gold); padding-left:12px; }
+.stat strong {
+  display:block;
+  color:var(--gold-light);
+  font-size:23px;
+  font-family:'Cormorant Garamond',serif;
+}
+.stat span { font-size:10px; color:var(--muted); }
+
+.features { background:var(--dark2); }
+.feature-grid {
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:18px;
+}
+.feature {
+  border:1px solid rgba(213,168,76,.2);
+  padding:30px 23px;
+  background:rgba(255,255,255,.015);
+  transition:.3s;
+}
+.feature:hover { border-color:var(--gold); transform:translateY(-5px); }
+.feature-icon { font-size:30px; margin-bottom:15px; }
+.feature h3 {
+  font-family:'Cormorant Garamond',serif;
+  font-size:25px;
+  color:var(--gold-light);
+  margin-bottom:10px;
+}
+.feature p { color:var(--muted); font-size:12px; line-height:1.9; }
+
+.menu-section { background:#18140f; }
+.menu-controls {
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  gap:10px;
+  flex-wrap:wrap;
+  margin-bottom:32px;
+}
+.tab {
+  padding:11px 20px;
+  background:transparent;
+  border:1px solid rgba(213,168,76,.4);
+  color:var(--cream);
+  font-size:11px;
+  transition:.25s;
+}
+.tab.active,.tab:hover {
+  background:var(--gold);
+  color:#17120b;
+  border-color:var(--gold);
+}
+.menu-grid {
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:0 40px;
+}
+.menu-item {
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  gap:15px;
+  padding:17px 0;
+  border-bottom:1px dashed rgba(213,168,76,.25);
+}
+.menu-title { display:flex; align-items:center; gap:9px; }
+.diet-dot {
+  width:9px;
+  height:9px;
+  border-radius:50%;
+  flex-shrink:0;
+}
+.diet-dot.veg { background:var(--veg); }
+.diet-dot.nonveg { background:var(--nonveg); }
+.menu-item h3 { font-size:13px; font-weight:500; }
+.menu-item strong { color:var(--gold-light); white-space:nowrap; font-size:13px; }
+.menu-note {
+  color:var(--muted);
+  font-size:11px;
+  text-align:center;
+  margin-top:28px;
+}
+
+.gallery-grid {
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:15px;
+}
+.gallery-grid img {
+  width:100%;
+  height:250px;
+  object-fit:cover;
+  border:1px solid rgba(213,168,76,.25);
+  transition:.4s;
+}
+.gallery-grid img:hover { transform:scale(1.02); }
+
+.banquet {
+  background:
+    linear-gradient(rgba(13,10,7,.88),rgba(13,10,7,.9)),
+    url('https://images.unsplash.com/photo-1519167758481-83f550bb49b3?auto=format&fit=crop&w=1600&q=85') center/cover;
+  text-align:center;
+}
+.banquet-content { max-width:720px; margin:auto; }
+.banquet h2 {
+  font-family:'Cormorant Garamond',serif;
+  font-size:clamp(42px,6vw,65px);
+  margin:18px 0;
+}
+.banquet p {
+  color:#d3c8b8;
+  font-size:13px;
+  line-height:2;
+  margin-bottom:28px;
+}
+.banquet-tags {
+  display:flex;
+  flex-wrap:wrap;
+  justify-content:center;
+  gap:10px;
+  margin-bottom:30px;
+}
+.banquet-tags span {
+  border:1px solid rgba(213,168,76,.5);
+  color:var(--gold-light);
+  padding:9px 15px;
+  font-size:11px;
+}
+
+.booking-grid {
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:45px;
+  align-items:start;
+}
+.booking-info h2 {
+  font-family:'Cormorant Garamond',serif;
+  font-size:48px;
+  margin:12px 0;
+}
+.booking-info p { color:var(--muted); font-size:13px; line-height:2; }
+.contact-line {
+  display:flex;
+  gap:13px;
+  margin-top:22px;
+  align-items:center;
+}
+.contact-line span { font-size:23px; }
+.contact-line small { color:var(--muted); display:block; font-size:10px; }
+.contact-line strong { font-size:13px; color:var(--gold-light); }
+
+.booking-form {
+  background:var(--dark2);
+  border:1px solid rgba(213,168,76,.25);
+  padding:30px;
+}
+.booking-form h3 {
+  font-family:'Cormorant Garamond',serif;
+  font-size:31px;
+  margin-bottom:20px;
+}
+.booking-form input,.booking-form select,.booking-form textarea {
+  width:100%;
+  background:#15120e;
+  border:1px solid rgba(213,168,76,.25);
+  padding:14px;
+  margin-bottom:13px;
+  color:var(--cream);
+  font-family:inherit;
+  font-size:12px;
+  outline:none;
+}
+.booking-form input:focus,.booking-form select:focus,.booking-form textarea:focus {
+  border-color:var(--gold);
+}
+.booking-form textarea { min-height:90px; resize:vertical; }
+.booking-form .btn { width:100%; }
+.form-status {
+  margin-top:12px;
+  font-size:12px;
+  color:var(--gold-light);
+  min-height:18px;
+}
+
+.location { background:var(--dark2); }
+.location-grid {
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:30px;
+}
+.location-info h3 {
+  font-family:'Cormorant Garamond',serif;
+  font-size:35px;
+  margin-bottom:15px;
+}
+.location-info p {
+  color:var(--muted);
+  font-size:12px;
+  line-height:2;
+  margin-bottom:15px;
+}
+.map-box {
+  min-height:300px;
+  background:#241e16;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  text-align:center;
+  border:1px solid rgba(213,168,76,.25);
+  padding:25px;
+}
+.map-box div { max-width:300px; }
+.map-box span { font-size:42px; }
+.map-box h3 {
+  font-family:'Cormorant Garamond',serif;
+  font-size:27px;
+  margin:12px 0;
+}
+.map-box p { color:var(--muted); font-size:12px; line-height:1.8; margin-bottom:20px; }
+
+footer { padding:55px 0 20px; background:#0d0b08; }
+.footer-grid {
+  display:grid;
+  grid-template-columns:1.4fr 1fr 1fr;
+  gap:35px;
+  padding-bottom:35px;
+}
+.footer-grid h3 {
+  color:var(--gold-light);
+  font-family:'Cormorant Garamond',serif;
+  font-size:25px;
+  margin-bottom:15px;
+}
+.footer-grid p,.footer-grid a {
+  color:var(--muted);
+  font-size:11px;
+  line-height:2.2;
+  display:block;
+}
+.footer-bottom {
+  border-top:1px solid rgba(213,168,76,.18);
+  padding-top:18px;
+  text-align:center;
+  color:#887d6e;
+  font-size:10px;
+}
+.whatsapp-float {
+  position:fixed;
+  bottom:22px;
+  right:20px;
+  z-index:150;
+  background:#20c56b;
+  color:#fff;
+  padding:14px 19px;
+  border-radius:50px;
+  font-size:12px;
+  font-weight:600;
+  box-shadow:0 5px 25px rgba(0,0,0,.53);
+}
+.whatsapp-float:hover { background:#159c51; }
+
+@media(max-width:850px) {
+  .menu-toggle { display:block; }
+  .nav-links {
+    display:none;
+    position:absolute;
+    top:78px;
+    left:0;
+    width:100%;
+    background:#15120e;
+    flex-direction:column;
+    align-items:stretch;
+    padding:20px 6%;
+    border-bottom:1px solid rgba(213,168,76,.3);
+    gap:0;
+  }
+  .nav-links.show { display:flex; }
+  .nav-links a { padding:13px 0; border-bottom:1px solid rgba(255,255,255,.07); }
+  .nav-btn { display:none; }
+  .hero { min-height:570px; background-position:60% center; }
+  .intro-grid,.booking-grid,.location-grid { grid-template-columns:1fr; }
+  .intro-image { min-height:340px; }
+  .feature-grid { grid-template-columns:1fr 1fr; }
+  .footer-grid { grid-template-columns:1fr 1fr; }
+}
+@media(max-width:580px) {
+  .topbar { font-size:9px; }
+  .hero { min-height:560px; }
+  .hero h1 { font-size:57px; }
+  .section { padding:70px 0; }
+  .feature-grid,.menu-grid,.gallery-grid,.footer-grid { grid-template-columns:1fr; }
+  .gallery-grid img { height:230px; }
+  .stats { gap:7px; }
+  .stat strong { font-size:20px; }
+  .booking-form { padding:22px; }
+  .intro-text h2,.booking-info h2 { font-size:41px; }
+}
+</style>
+</head>
+
+<body>
+
+<div class="topbar">
+  ✦ FAMILY DINING • BANQUET HALL • HIGHWAY FOOD STOP ✦
+</div>
+
+<header>
+  <nav class="nav" aria-label="Primary navigation">
+    <a href="#home" class="logo">
+      RAJ DARBAR
+      <small>FAMILY RESTAURANT</small>
+    </a>
+
+    <button class="menu-toggle" id="menuToggle" type="button" aria-label="Toggle menu" aria-expanded="false" aria-controls="navLinks">☰</button>
+
+    <div class="nav-links" id="navLinks">
+      <a href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#facilities">Facilities</a>
+      <a href="#menu">Menu</a>
+      <a href="#banquet">Banquet</a>
+      <a href="#contact">Contact</a>
+    </div>
+
+    <a class="nav-btn" href="#booking">BOOK A TABLE ↗</a>
+  </nav>
+</header>
+
+<main>
+
+<section class="hero" id="home">
+  <div class="container">
+    <div class="hero-content">
+      <div class="eyebrow">Welcome to Raj Darbar • Tajpur</div>
+      <h1>A Royal Taste.<br><span>A Family Experience.</span></h1>
+      <p>
+        Discover delicious Indian flavours, special biryani,
+        mouth-watering tandoori dishes and warm family hospitality
+        at Raj Darbar Family Restaurant.
+      </p>
+      <div class="hero-buttons">
+        <a class="btn" href="#menu">EXPLORE OUR MENU ↗</a>
+        <a class="btn btn-outline" href="https://wa.me/917070307026?text=Namaste%20Raj%20Darbar%2C%20I%20would%20like%20to%20make%20an%20inquiry." target="_blank" rel="noopener noreferrer">WHATSAPP US</a>
+      </div>
+      <div class="hero-note">ESTABLISHED 2014 &nbsp; • &nbsp; TAJPUR, SAMASTIPUR</div>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="about">
+  <div class="container intro-grid">
+    <div class="intro-image" role="img" aria-label="Raj Darbar dining interior"></div>
+    <div class="intro-text">
+      <div class="eyebrow">Our Story</div>
+      <h2>Good Food.<br><span>Beautiful Memories.</span></h2>
+      <p>
+        Since 2014, Raj Darbar Family Restaurant has been welcoming
+        guests with delicious food and comfortable dining.
+        Whether you're travelling along the highway or enjoying
+        a family meal, we aim to make every visit special.
+      </p>
+      <p>
+        From aromatic biryani and flavourful tandoori dishes to
+        family dining and special celebrations, there is something
+        for everyone at Raj Darbar.
+      </p>
+      <div class="stats">
+        <div class="stat"><strong>2014</strong><span>Established</span></div>
+        <div class="stat"><strong>4.0★</strong><span>Google rating*</span></div>
+        <div class="stat"><strong>Daily</strong><span>Open all week</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section features" id="facilities">
+  <div class="container">
+    <div class="section-heading">
+      <div class="eyebrow">Experience Raj Darbar</div>
+      <h2>More Than Just A Meal</h2>
+      <div class="gold-line"></div>
+      <p>Comfort, convenience and hospitality for every occasion.</p>
+    </div>
+
+    <div class="feature-grid">
+      <div class="feature">
+        <div class="feature-icon">🍽️</div>
+        <h3>Family Dining</h3>
+        <p>Spacious indoor dining hall and separate private family cabins for a comfortable meal.</p>
+      </div>
+      <div class="feature">
+        <div class="feature-icon">🎉</div>
+        <h3>Banquet Hall</h3>
+        <p>AC and Non-AC banquet hall facilities for birthdays, weddings, anniversaries and parties.</p>
+      </div>
+      <div class="feature">
+        <div class="feature-icon">🍛</div>
+        <h3>Outdoor Catering</h3>
+        <p>Food catering inquiries for celebrations and special gatherings.</p>
+      </div>
+      <div class="feature">
+        <div class="feature-icon">🚗</div>
+        <h3>Highway Parking</h3>
+        <p>Convenient free parking for cars and bikes near the NH highway.</p>
+      </div>
+      <div class="feature">
+        <div class="feature-icon">🥡</div>
+        <h3>Takeaway & Delivery</h3>
+        <p>Ask us about takeaway and local home delivery availability in Tajpur.</p>
+      </div>
+      <div class="feature">
+        <div class="feature-icon">👨‍👩‍👧‍👦</div>
+        <h3>Family Friendly</h3>
+        <p>Wheelchair-accessible seating and kids' high chairs for a welcoming family visit.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="section menu-section" id="menu">
+  <div class="container">
+    <div class="section-heading">
+      <div class="eyebrow">Made With Flavour</div>
+      <h2>Explore Our Menu</h2>
+      <div class="gold-line"></div>
+      <p>Discover some of the favourites from the Raj Darbar kitchen.</p>
+    </div>
+
+    <div class="menu-controls" role="tablist" aria-label="Menu categories">
+      <button class="tab active" type="button" role="tab" aria-selected="true" data-menu="biryani">Biryani & Rice</button>
+      <button class="tab" type="button" role="tab" aria-selected="false" data-menu="tandoor">Tandoor & Kabab</button>
+      <button class="tab" type="button" role="tab" aria-selected="false" data-menu="main">Main Course & Starters</button>
+      <button class="tab" type="button" role="tab" aria-selected="false" data-menu="bread">Breads & Sweets</button>
+    </div>
+
+    <div class="menu-grid" id="menuGrid" role="tabpanel"></div>
+
+    <p class="menu-note">
+      Menu prices are as provided. Please confirm current availability and prices with the restaurant.
+    </p>
+    <div style="text-align:center;margin-top:30px">
+      <a class="btn" href="https://wa.me/917070307026?text=Namaste%20Raj%20Darbar%2C%20please%20share%20your%20complete%20menu." target="_blank" rel="noopener noreferrer">ASK FOR FULL MENU ON WHATSAPP ↗</a>
+    </div>
+  </div>
+</section>
+
+<section class="section" id="gallery">
+  <div class="container">
+    <div class="section-heading">
+      <div class="eyebrow">A Taste Of Raj Darbar</div>
+      <h2>Food & Dining</h2>
+      <div class="gold-line"></div>
+      <p>A glimpse of the dining experience.</p>
+    </div>
+    <div class="gallery-grid">
+      <img src="https://lh3.googleusercontent.com/grass-cs/AL4_8WiQ08tfQmLEzj2XyDT0tEQTlO3XwgZynJcRjdQN30eaVxCBTbqwiuVmMojXM-w1ILla7y6Twxp5AVzotUdwacZeFwa8lT7DjF2tSWpTf5ZN-F8kaMBOBvjLChwFcBKUFBL_CzEHTqopDwyU=k-no" alt="Paneer Fried Rice" loading="lazy">
+      <img src="https://lh3.googleusercontent.com/grass-cs/AL4_8Wjzwttffc8FcPFgbXcENz_QOobsRxKH6kVhpNzAOXu17SG4yZIkA9-vu9djZoj7lVZAXb6QXRjMjdKyILVcd0LcS0hY96ht7oU7zgLLUSxjqCCSG-SiBi0k4RBKKb5u6z_6Dc6U=k-no" alt="Indian Curry and Naan Platter" loading="lazy">
+      <img src="https://lh3.googleusercontent.com/grass-cs/AL4_8WjVKH88BeP8NIZ273pYDcvq1HuXx6CHlPwaiRChidF9an_57r4sCvsLMeO3fPLcSZYQ8pK8DlNyFS8L68saG18dKKgPt45gfKdTPD3wGXY5VObXgmJM-j2T3OPPlK25KAmltD7odZxSsZzV=k-no" alt="Special Biryani Platter with Chutney" loading="lazy">
+    </div>
+  </div>
+</section>
+
+<section class="section banquet" id="banquet">
+  <div class="container banquet-content">
+    <div class="eyebrow">Celebrate Special Moments</div>
+    <h2>Make Your Celebrations Memorable</h2>
+    <p>
+      Planning a birthday, wedding, anniversary or family gathering?
+      Ask about Raj Darbar's AC and Non-AC banquet hall facilities
+      and outdoor catering services.
+    </p>
+    <div class="banquet-tags">
+      <span>Weddings</span>
+      <span>Birthdays</span>
+      <span>Anniversaries</span>
+      <span>Family Parties</span>
+      <span>Outdoor Catering</span>
+    </div>
+    <a class="btn" href="https://wa.me/917070307026?text=Namaste%20Raj%20Darbar%2C%20I%20want%20to%20inquire%20about%20your%20banquet%20hall%20and%20catering." target="_blank" rel="noopener noreferrer">INQUIRE ABOUT BANQUET ↗</a>
+  </div>
+</section>
+
+<section class="section" id="booking">
+  <div class="container booking-grid">
+    <div class="booking-info">
+      <div class="eyebrow">Your Table Awaits</div>
+      <h2>Plan Your Visit</h2>
+      <p>
+        Planning a family lunch, dinner or special gathering?
+        Send us an inquiry on WhatsApp and our team can help
+        you with availability.
+      </p>
+      <div class="contact-line">
+        <span>📞</span>
+        <div><small>CALL / WHATSAPP</small><strong>+91 70703 07026</strong></div>
+      </div>
+      <div class="contact-line">
+        <span>🕙</span>
+        <div><small>OPENING HOURS</small><strong>Every Day • 10 AM – 10 PM</strong></div>
+      </div>
+      <div class="contact-line">
+        <span>📍</span>
+        <div><small>LOCATION</small><strong>Tajpur, Samastipur, Bihar</strong></div>
+      </div>
+    </div>
+
+    <form class="booking-form" id="bookingForm">
+      <h3>Send An Inquiry</h3>
+      <input id="guestName" type="text" placeholder="Your Name" required>
+      <input id="guestPhone" type="tel" pattern="[0-9+\-\s]{10,15}" placeholder="Your Phone Number" required>
+      <select id="inquiryType" required>
+        <option value="">Select Inquiry Type</option>
+        <option>Table Reservation</option>
+        <option>Banquet Hall Inquiry</option>
+        <option>Outdoor Catering</option>
+        <option>Food / Menu Inquiry</option>
+        <option>Other</option>
+      </select>
+      <input id="guestDate" type="date">
+      <input id="guestGuests" type="number" min="1" placeholder="Number of Guests">
+      <textarea id="guestMessage" placeholder="Tell us more about your inquiry"></textarea>
+      <button class="btn" type="submit">SEND VIA WHATSAPP ↗</button>
+      <p class="form-status" id="formStatus" role="status" aria-live="polite"></p>
+    </form>
+  </div>
+</section>
+
+<section class="section location" id="contact">
+  <div class="container">
+    <div class="section-heading">
+      <div class="eyebrow">Find Us</div>
+      <h2>Visit Raj Darbar</h2>
+      <div class="gold-line"></div>
+      <p>Stop by for a delicious meal and a comfortable dining experience.</p>
+    </div>
+    <div class="location-grid">
+      <div class="location-info">
+        <h3>Raj Darbar Family Restaurant</h3>
+        <p>
+          Near Honda Showroom, Gandhi Chowk,<br>
+          NH-28 (NH-122), Tajpur,<br>
+          District Samastipur, Bihar – 848130.
+        </p>
+        <p><strong style="color:var(--gold-light)">Landmark:</strong> Near Powertech Tractor Dealership, Gandhi Chowk.</p>
+        <p><strong style="color:var(--gold-light)">Phone:</strong> +91 70703 07026</p>
+        <p><strong style="color:var(--gold-light)">Hours:</strong> Monday – Sunday, 10 AM – 10 PM</p>
+        <a class="btn" href="https://www.google.com/maps/search/?api=1&query=Raj+Darbar+Family+Restaurant+Tajpur+Samastipur+Bihar" target="_blank" rel="noopener noreferrer">GET DIRECTIONS ↗</a>
+      </div>
+      <div class="map-box">
+        <div>
+          <span>📍</span>
+          <h3>Located at Gandhi Chowk</h3>
+          <p>Near Honda Showroom, NH-122, Tajpur, Samastipur, Bihar.</p>
+          <a class="btn btn-outline" href="https://www.google.com/maps/search/?api=1&query=Raj+Darbar+Family+Restaurant+Tajpur+Samastipur+Bihar" target="_blank" rel="noopener noreferrer">OPEN GOOGLE MAPS</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h3>RAJ DARBAR</h3>
+        <p>Family Restaurant</p>
+        <p>Serving delicious food and warm hospitality in Tajpur since 2014.</p>
+      </div>
+      <div>
+        <h3>Quick Links</h3>
+        <a href="#about">About Us</a>
+        <a href="#facilities">Our Facilities</a>
+        <a href="#menu">Food Menu</a>
+        <a href="#banquet">Banquet Hall</a>
+      </div>
+      <div>
+        <h3>Contact</h3>
+        <a href="tel:+917070307026">+91 70703 07026</a>
+        <a href="#contact">Tajpur, Samastipur, Bihar</a>
+        <a href="#booking">Reservation Inquiry</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      © <span id="year"></span> Raj Darbar Family Restaurant. All Rights Reserved.
+    </div>
+  </div>
+</footer>
+
+<a class="whatsapp-float" href="https://wa.me/917070307026?text=Namaste%20Raj%20Darbar%2C%20I%20have%20an%20inquiry." target="_blank" rel="noopener noreferrer">☘ WhatsApp</a>
+
+<script>
+const menuData = {
+  biryani: [
+    ["Raj Darbar Spl. Non-Veg Biryani", "₹320", "nonveg"],
+    ["Chicken Hyderabadi Biryani", "₹250", "nonveg"],
+    ["Raj Darbar Spl. Veg Pulao", "₹235", "veg"],
+    ["Veg Navratan Pulao", "₹210", "veg"],
+    ["Mix Veg Fried Rice", "₹170", "veg"]
+  ],
+  tandoor: [
+    ["Raj Darbar Special Kabab", "₹650", "nonveg"],
+    ["Chicken Sahjani Kabab", "₹450", "nonveg"],
+    ["Chicken Tandoori (Full)", "₹400", "nonveg"],
+    ["Chicken Tandoori (Half)", "₹220", "nonveg"],
+    ["Chicken Shahi Kabab", "₹350", "nonveg"],
+    ["Chicken Tikka", "₹310", "nonveg"],
+    ["Paneer Malai Tikka", "₹310", "veg"],
+    ["Chicken Afghani Kabab (Half)", "₹300", "nonveg"],
+    ["Chicken Seekh Kabab", "₹300", "nonveg"],
+    ["Chicken Kali Mirch Kabab", "₹300", "nonveg"],
+    ["Paneer Tikka", "₹250", "veg"],
+    ["Paneer Boti Kabab", "₹230", "veg"],
+    ["Paneer Hara Bhara Kabab", "₹230", "veg"],
+    ["Paneer Seekh Kabab", "₹230", "veg"],
+    ["Mushroom Tikka", "₹230", "veg"]
+  ],
+  main: [
+    ["Mutton Chorma", "₹380", "nonveg"],
+    ["Chicken Lollipop", "₹290", "nonveg"],
+    ["Mushroom Do Pyaza", "₹270", "veg"],
+    ["Paneer Butter Masala", "₹260", "veg"],
+    ["Chilli Chicken", "Price on request", "nonveg"]
+  ],
+  bread: [
+    ["Kashmiri Naan", "₹160", "veg"],
+    ["Shahi Naan", "₹160", "veg"],
+    ["Veg Stuffed Paratha", "₹85", "veg"],
+    ["Green Salad (Large)", "₹70", "veg"],
+    ["Butter Naan", "₹55", "veg"],
+    ["Gulab Jamun (1 Pc)", "₹35", "veg"]
+  ]
+};
+
+const menuGrid = document.getElementById("menuGrid");
+const tabs = Array.from(document.querySelectorAll(".tab"));
+
+function showMenu(category) {
+  menuGrid.innerHTML = menuData[category].map(([name, price, type]) => `
+    <div class="menu-item">
+      <div class="menu-title">
+        <span class="diet-dot ${type}" aria-label="${type === "veg" ? "Vegetarian" : "Non-vegetarian"}"></span>
+        <h3>${name}</h3>
+      </div>
+      <strong>${price}</strong>
+    </div>
+  `).join("");
+}
+
+tabs.forEach(tab => {
+  tab.addEventListener("click", () => {
+    tabs.forEach(t => {
+      t.classList.remove("active");
+      t.setAttribute("aria-selected", "false");
+    });
+    tab.classList.add("active");
+    tab.setAttribute("aria-selected", "true");
+    showMenu(tab.dataset.menu);
+  });
+});
+
+showMenu("biryani");
+
+const menuToggle = document.getElementById("menuToggle");
+const navLinks = document.getElementById("navLinks");
+
+menuToggle.addEventListener("click", () => {
+  const isOpen = navLinks.classList.toggle("show");
+  menuToggle.setAttribute("aria-expanded", String(isOpen));
+});
+
+navLinks.querySelectorAll("a").forEach(link => {
+  link.addEventListener("click", () => {
+    navLinks.classList.remove("show");
+    menuToggle.setAttribute("aria-expanded", "false");
+  });
+});
+
+document.getElementById("bookingForm").addEventListener("submit", function(e) {
+  e.preventDefault();
+
+  const name = document.getElementById("guestName").value.trim();
+  const phone = document.getElementById("guestPhone").value.trim();
+  const type = document.getElementById("inquiryType").value;
+  const date = document.getElementById("guestDate").value || "Not specified";
+  const guests = document.getElementById("guestGuests").value || "Not specified";
+  const message = document.getElementById("guestMessage").value.trim() || "No additional message";
+
+  const text = `Namaste Raj Darbar Family Restaurant!
+
+Inquiry Type: ${type}
+Name: ${name}
+Phone: ${phone}
+Date: ${date}
+Number of Guests: ${guests}
+Message: ${message}
+
+I found your website and would like to make an inquiry.`;
+
+  window.open("https://wa.me/917070307026?text=" + encodeURIComponent(text), "_blank", "noopener noreferrer");
+  document.getElementById("formStatus").textContent = "Opening WhatsApp with your inquiry...";
+});
+
+document.getElementById("year").textContent = new Date().getFullYear();
+</script>
+
+</body>
+</html>
